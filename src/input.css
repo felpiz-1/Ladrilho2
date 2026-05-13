@@ -1,1 +1,5 @@
 @import "tailwindcss";
+
+.tema-dark {
+    background-color: rgb(0, 0, 53);
+}
